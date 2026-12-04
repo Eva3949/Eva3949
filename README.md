@@ -1,300 +1,344 @@
-&#x20;\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020617,35:172554,70:4F46E5,100:7C3AED&text=SAMUEL%20TENKIR&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20%7C%20FLUTTER&descSize=15&descAlignY=60&animation=fadeIn&stroke=6366F1&strokeWidth=1](https://capsule-render.vercel.app/api?type=venom\&height=300\&color=0:020617,35:172554,70:4F46E5,100:7C3AED\&text=SAMUEL%20TENKIR\&fontSize=58\&fontColor=FFFFFF\&fontAlignY=42\&desc=SOFTWARE%20ENGINEERING%20%7C%20FULL-STACK%20%7C%20FLUTTER\&descSize=15\&descAlignY=60\&animation=fadeIn\&stroke=6366F1\&strokeWidth=1)" width="100%" />
+# 👋 Hey, I'm **Samuel Tenkir**
 
-\<br/>
+### `Software Engineering Student` · `Full-Stack Developer` · `Flutter Developer`
 
-\<a href="[https://samuelportweb.vercel.app](https://samuelportweb.vercel.app)">\<img src="[https://img.shields.io/badge/PORTFOLIO-Visit%20Website-6366F1?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-Visit%20Website-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white)"/>\</a>
-\<a href="[https://github.com/Eva3949](https://github.com/Eva3949)">\<img src="[https://img.shields.io/badge/GITHUB-Eva3949-111827?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Eva3949-111827?style=for-the-badge\&logo=github\&logoColor=white)"/>\</a>
-\<a href="[https://evadevstudio.com](https://evadevstudio.com)">\<img src="[https://img.shields.io/badge/EVadevstudio-Digital%20Excellence-7C3AED?style=for-the-badge&logo=codefactor&logoColor=white](https://img.shields.io/badge/EVadevstudio-Digital%20Excellence-7C3AED?style=for-the-badge\&logo=codefactor\&logoColor=white)"/>\</a>
+**I design and build secure, scalable, and meaningful digital products.**
 
-\<br/>\<br/>
+<p>
+  <a href="https://samuelportweb.vercel.app">
+    <img src="https://img.shields.io/badge/🌐%20Portfolio-0A66C2?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/Eva3949">
+    <img src="https://img.shields.io/badge/GitHub-Eva3949-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://evadevstudio.com">
+    <img src="https://img.shields.io/badge/EvaDevStudio-6C47FF?style=for-the-badge" />
+  </a>
+</p>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=818CF8&center=true&vCenter=true&width=700&lines=Building+Digital+Experiences.;Engineering+Scalable+Solutions.;Turning+Ideas+Into+Real+Products.;Building.+Learning.+Engineering](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=19\&duration=3000\&pause=1000\&color=818CF8\&center=true\&vCenter=true\&width=700\&lines=Building+Digital+Experiences.;Engineering+Scalable+Solutions.;Turning+Ideas+Into+Real+Products.;Building.+Learning.+Engineering)." alt="Animated introduction" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,50:4F46E5,100:7C3AED&height=220&section=header&text=Engineering%20Digital%20Excellence&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
-\<br/>
-
-**I design, engineer, and build secure, scalable, and meaningful digital products.**
-
-*From intuitive user interfaces to robust backend systems and mobile applications.*
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=Eva3949&label=PROFILE%20VIEWS&color=6366F1&style=flat-square](https://komarev.com/ghpvc/?username=Eva3949\&label=PROFILE%20VIEWS\&color=6366F1\&style=flat-square)" />
-\<img src="[https://img.shields.io/github/followers/Eva3949?label=FOLLOWERS&style=flat-square&color=6366F1](https://img.shields.io/github/followers/Eva3949?label=FOLLOWERS\&style=flat-square\&color=6366F1)" />
-\<img src="[https://img.shields.io/github/stars/Eva3949?label=TOTAL%20STARS&style=flat-square&color=7C3AED](https://img.shields.io/github/stars/Eva3949?label=TOTAL%20STARS\&style=flat-square\&color=7C3AED)" />
-
-\</div>
+</div>
 
 ---
 
-## 01 / ABOUT ME
+## 🧑‍💻 About Me
 
-\<img align="right" width="290" src="[https://github-readme-stats.vercel.app/api?username=Eva3949&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Eva3949\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=818CF8\&icon_color=818CF8\&text_color=C9D1D9\&rank_icon=github)" />
+I'm a **Software Engineering student at Adama Science and Technology University (ASTU)** with a strong passion for turning ideas into real-world software.
 
-Hello! I'm **Samuel Tenkir**, a Software Engineering student at **Adama Science and Technology University (ASTU)** and a passionate Full-Stack and Flutter Developer.
-
-I enjoy transforming ideas into functional, reliable, and user-centered digital products.
-
-My engineering interests span the entire development lifecycle:
-
-- Modern web application development
-- Cross-platform mobile engineering
-- Backend systems and REST APIs
-- Database architecture and management
-- Authentication and application security
-- Software architecture and system design
-- UI/UX and product development
-
-I believe great software is more than working code. It is a combination of thoughtful design, engineering discipline, performance, and real-world impact.
-
-\<br clear="right"/>
-
-> [!IMPORTANT]
-> **My engineering principle:** Don't just write code. Engineer solutions.
+I enjoy working across the stack — from **designing interfaces and mobile experiences** to building **APIs, databases, authentication systems, and scalable application architectures**.
 
 ---
 
-## 02 / TECHNOLOGY ECOSYSTEM
+# 🛠️ Technology Stack
 
-*Technologies and tools I work with across different areas of software engineering.*
+### 💻 Languages
 
-### Programming Languages
+<p>
+<img src="https://skillicons.dev/icons?i=js,ts,dart,php,java,python,html,css" />
+</p>
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=js,ts,dart,php,java,python,html,css&theme=dark](https://skillicons.dev/icons?i=js,ts,dart,php,java,python,html,css\&theme=dark)" />
-\</p>
+### 🌐 Frontend & Web
 
-### Frontend Engineering
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind" />
+</p>
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark](https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css\&theme=dark)" />
-\</p>
+### 📱 Mobile
 
-### Backend Engineering
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase,supabase" />
+</p>
 
-\<p align="left">
-\<img src="[https://skillicons.dev/icons?i=nodejs,php,express&theme=dark](https://skillicons.dev/icons?i=nodejs,php,express\&theme=dark)" />
-\</p>
+### 🗄️ Backend & Database
 
-### Mobile Engineering
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,php,mysql,postgres,firebase" />
+</p>
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=flutter,dart,firebase,supabase&theme=dark](https://skillicons.dev/icons?i=flutter,dart,firebase,supabase\&theme=dark)" /> \</p>
+### ⚙️ Tools & Workflow
 
-### Databases & Cloud
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,docker" />
+</p>
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase&theme=dark](https://skillicons.dev/icons?i=mysql,postgres,firebase,supabase\&theme=dark)" /> \</p>
+```text
+┌─────────────────────────────────────────────────────────────┐
+│                     SOFTWARE ENGINEER                       │
+├─────────────────────────────────────────────────────────────┤
+│  🌐 Web             Full-Stack Applications                 │
+│  📱 Mobile          Flutter & Dart                          │
+│  ⚙️ Backend         APIs, Authentication & Business Logic   │
+│  🗄️ Database        MySQL, PostgreSQL & Firebase            │
+│  🎨 Frontend        React, Next.js & Modern UI/UX           │
+│  🧠 Engineering     Architecture, Clean Code & Scalability  │
+└─────────────────────────────────────────────────────────────┘
+```
 
-### Development Tools
+### What drives me
 
-\<p align="left"> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman,docker\&theme=dark)" /> \</p>
+* 🚀 Building products that solve real problems
+* 🧩 Designing clean and maintainable software architectures
+* 🔐 Creating secure applications and reliable APIs
+* 🎨 Combining engineering with thoughtful UI/UX
+* 📚 Continuously learning new technologies and engineering practices
+* 🌍 Building technology that can create meaningful impact
+
+> **"Don't just write code. Engineer solutions."**
 
 ---
 
-## 03 / ENGINEERING CAPABILITIES
+## ⚡ Engineering Focus
 
-\<table> \<tr> \<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%">
 
 ### 🌐 Full-Stack Development
 
-- React & Next.js
-- Node.js & PHP
-- RESTful API development
-- Authentication & authorization
-- Database integration
-- Responsive web applications
+Building modern web applications with:
 
-\</td> \<td width="50%" valign="top">
+* React & Next.js
+* Node.js & PHP
+* REST APIs
+* MySQL & PostgreSQL
+* Authentication & authorization
+* API integrations
+
+</td>
+<td width="50%">
 
 ### 📱 Mobile Engineering
 
-- Flutter & Dart
-- Cross-platform development
-- Firebase & Supabase
-- API integration
-- Offline-first functionality
-- Mobile UI/UX
+Creating cross-platform mobile experiences with:
 
-\</td> \</tr> \<tr> \<td width="50%" valign="top">
+* Flutter & Dart
+* Firebase
+* Supabase
+* REST API integration
+* Local/offline data
+* Modern responsive UI
 
-### 🏗️ Software Architecture
+</td>
+</tr>
 
-- Clean code principles
-- System design
-- Database modeling
-- Scalable application architecture
-- Security considerations
-- Maintainable systems
+<tr>
+<td width="50%">
 
-\</td> \<td width="50%" valign="top">
+### 🏗️ Software Engineering
 
-### 🎨 Product Engineering
+Focused on:
 
-- UI/UX design
-- Figma prototyping
-- Responsive interfaces
-- Design systems
-- User-centered development
-- Product thinking
+* Clean architecture
+* Scalable systems
+* Maintainable code
+* Database design
+* Security
+* System design
 
-\</td> \</tr> \</table>
+</td>
+<td width="50%">
 
----
+### 🎨 Product & UI/UX
 
-## 04 / FEATURED PROJECTS
+I care about:
 
-*Real-world applications built to solve practical problems.*
+* User experience
+* Responsive interfaces
+* Design systems
+* Figma
+* Accessibility
+* Simple and intuitive products
 
-### 🎓 ASTU EXAM
+</td>
+</tr>
+</table>
 
-\<a href="[https://play.google.com/store/apps/details?id=com.evadevstudio.astuexam](https://play.google.com/store/apps/details?id=com.evadevstudio.astuexam)"> \<img src="[https://img.shields.io/badge/GOOGLE%20PLAY-Available-34A853?style=for-the-badge&logo=googleplay&logoColor=white](https://img.shields.io/badge/GOOGLE%20PLAY-Available-34A853?style=for-the-badge\&logo=googleplay\&logoColor=white)"/> \</a> \<a href="[https://github.com/Eva3949/ASTU-EXAM-APP](https://github.com/Eva3949/ASTU-EXAM-APP)"> \<img src="[https://img.shields.io/badge/SOURCE%20CODE-GitHub-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/SOURCE%20CODE-GitHub-181717?style=for-the-badge\&logo=github)"/> \</a>
-
-**An academic companion and examination preparation platform for ASTU students.**
-
-ASTU EXAM is a Flutter-powered educational application designed to make academic resources, examination preparation, and student productivity tools accessible in one place.
-
-**Core Features**
-
-- Examination resources for Freshman semesters
-- Exit examination preparation for CS and SE
-- Questions, answers, and explanations
-- AI-powered academic assistance
-- GPA calculator
-- Pomodoro timer and task management
-- Mobile code runner
-- Offline learning materials
-- Secure authentication and email verification
-- Payment and receipt processing
-
-**Technology:** Flutter · Dart · PHP · MySQL · Firebase · REST APIs · AI Integration
 
 ---
 
-### 🏢 EvaDevStudio
+# 🚀 Featured Work
 
-\<a href="[https://evadevstudio.com](https://evadevstudio.com)"> \<img src="[https://img.shields.io/badge/VISIT%20WEBSITE-6C47FF?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/VISIT%20WEBSITE-6C47FF?style=for-the-badge\&logo=vercel\&logoColor=white)"/> \</a>
+## 🎓 ASTU EXAM
 
-**Engineering Digital Excellence.**
+> **A complete academic companion and examination platform for ASTU students.**
 
-EvaDevStudio is my software development initiative focused on designing and developing practical digital solutions for individuals, organizations, and businesses.
+ASTU EXAM is a Flutter-based learning platform designed to help students prepare for examinations while providing useful academic productivity tools.
 
-**Our development areas**
+### ✨ Highlights
 
-| Area                | Focus                      |
-| ------------------- | -------------------------- |
-| Web Development     | Modern web applications    |
-| Mobile Development  | Cross-platform mobile apps |
-| Business Systems    | Management and automation  |
-| Backend Engineering | APIs and integrations      |
-| UI/UX Design        | User-centered interfaces   |
-| Database Systems    | Structured data solutions  |
+* 📚 Freshman examination resources
+* 🎓 Exit examination preparation
+* 💡 Answers with explanations
+* 🤖 AI-powered academic assistance
+* 🧮 GPA calculator
+* ⏱️ Pomodoro productivity timer
+* 📝 Task management
+* 💻 Mobile code runner
+* 📄 Offline learning materials
+* 🔐 Authentication & verification
+* 💳 Payment and receipt processing
 
----
-
-### 🌍 Trace Africa
-
-\<a href="[https://trace-africa-wine.vercel.app](https://trace-africa-wine.vercel.app)"> \<img src="[https://img.shields.io/badge/LIVE%20PROJECT-Visit%20Application-6366F1?style=for-the-badge&logo=vercel](https://img.shields.io/badge/LIVE%20PROJECT-Visit%20Application-6366F1?style=for-the-badge\&logo=vercel)"/> \</a>
-
-**A collaborative project developed during the Dev3pack Global Hackathon – November 2026.**
-
-Participating in this hackathon provided an opportunity to collaborate, transform ideas into a working product, and experience real-world team-based software development.
-
----
-
-## 05 / GITHUB ANALYTICS
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Eva3949&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=Eva3949\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=818CF8\&icon_color=818CF8\&text_color=C9D1D9\&rank_icon=github\&include_all_commits=true)" />
-
-\<img width="49%" src="[https://github-readme-streak-stats.herokuapp.com/?user=Eva3949&theme=transparent&hide_border=true&background=0D1117&ring=818CF8&fire=7C3AED&currStreakLabel=818CF8](https://github-readme-streak-stats.herokuapp.com/?user=Eva3949\&theme=transparent\&hide_border=true\&background=0D1117\&ring=818CF8\&fire=7C3AED\&currStreakLabel=818CF8)" />
-
-\<br/>\<br/>
-
-\<img width="55%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Eva3949&layout=compact&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9&langs_count=10](https://github-readme-stats.vercel.app/api/top-langs/?username=Eva3949\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=818CF8\&text_color=C9D1D9\&langs_count=10)" />
-
-\<br/>\<br/>
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Eva3949&bg_color=0D1117&color=818CF8&line=6366F1&point=A78BFA&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Eva3949\&bg_color=0D1117\&color=818CF8\&line=6366F1\&point=A78BFA\&area=true\&hide_border=true)" width="100%"/>
-
-\</div>
+<p>
+  <a href="https://astuexam.netlify.app">
+    <img src="https://img.shields.io/badge/🌐%20Live%20Project-0A66C2?style=for-the-badge" />
+  </a>
+  <a href="https://github.com/Eva3949/ASTU-EXAM-APP">
+    <img src="https://img.shields.io/badge/💻%20View%20Source-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-## 06 / CURRENT ENGINEERING INTERESTS
-
-I'm continuously developing my knowledge and practical experience in:
-
-- Advanced software architecture and system design
-- Scalable backend development
-- Modern full-stack application development
-- Flutter and mobile application engineering
-- Database optimization and data modeling
-- Application security
-- Cloud infrastructure and DevOps
-
-My focus is on understanding engineering principles deeply and applying them to build reliable systems.
-
 ---
 
-## 07 / DEVELOPMENT WORKFLOW
+## 🏢 EvaDevStudio
 
-\<div align="center">
+### Engineering Digital Excellence
 
-```mermaid
-flowchart TD
-    A([💡 IDEA]) --> B[🎨 DESIGN]
-    B --> C[🏗️ ARCHITECTURE]
-    C --> D[💻 DEVELOPMENT]
-    D --> E[🧪 TESTING]
-    E --> F[🚀 DEPLOYMENT]
-    F --> G([🌍 REAL-WORLD IMPACT])
+**EvaDevStudio** is my software development initiative focused on creating practical digital solutions for individuals, organizations and businesses.
 
-    style A fill:#312e81,color:#fff,stroke:#818cf8
-    style B fill:#312e81,color:#fff,stroke:#818cf8
-    style C fill:#312e81,color:#fff,stroke:#818cf8
-    style D fill:#312e81,color:#fff,stroke:#818cf8
-    style E fill:#312e81,color:#fff,stroke:#818cf8
-    style F fill:#312e81,color:#fff,stroke:#818cf8
-    style G fill:#166534,color:#fff,stroke:#22c55e
+### What we build
+
+```text
+🌐 Web Applications
+📱 Mobile Applications
+⚙️ Business Management Systems
+🔗 API & Third-Party Integrations
+🎨 UI/UX Design
+🗄️ Database Systems
+🚀 Digital Products
 ```
 
-**IDEA → DESIGN → ENGINEER → BUILD → TEST → DEPLOY → IMPACT**
-
-\</div>
+<p align="center">
+  <a href="https://evadevstudio.com">
+    <img src="https://img.shields.io/badge/🚀%20Visit%20EvaDevStudio-6C47FF?style=for-the-badge" />
+  </a>
+</p>
 
 ---
 
-## 08 / LET'S CONNECT
+# 📊 GitHub Activity
 
-I'm open to connecting with developers, collaborating on interesting projects, exploring software engineering opportunities, and building products that make a difference.
+<div align="center">
 
-\<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=Eva3949&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" height="180"/>
 
-\<a href="[https://samuelportweb.vercel.app](https://samuelportweb.vercel.app)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/PORTFOLIO-6366F1?style=for-the-badge\&logo=vercel\&logoColor=white)"/>
-\</a>
-\<a href="[https://github.com/Eva3949](https://github.com/Eva3949)">
-\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
-\<a href="[https://evadevstudio.com](https://evadevstudio.com)">
-\<img src="[https://img.shields.io/badge/EVadevstudio-7C3AED?style=for-the-badge&logo=codefactor&logoColor=white](https://img.shields.io/badge/EVadevstudio-7C3AED?style=for-the-badge\&logo=codefactor\&logoColor=white)"/>
-\</a>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Eva3949&theme=tokyonight&hide_border=true" height="180"/>
 
-\<br/>\<br/>
+</div>
 
-### BUILDING. LEARNING. ENGINEERING.
+<br>
 
-**Samuel Tenkir**
+<div align="center">
 
-*Software Engineering Student @ ASTU · Full-Stack Developer · Flutter Developer*
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eva3949&layout=compact&theme=tokyonight&hide_border=true&langs_count=10" />
 
-\<br/>
+</div>
 
-⭐ If you find my work interesting, consider giving my repositories a star!
+---
 
-\<br/>
+# 🧠 Currently Growing
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:020617&height=140&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7C3AED,50:4F46E5,100:020617\&height=140\&section=footer)" width="100%"/>
+I'm continuously improving my engineering skills in:
 
-\</div>
+```text
+System Design & Architecture       ███████████████████░  95%
+Full-Stack Development             ██████████████████░░  90%
+Flutter & Mobile Engineering       ██████████████████░░  90%
+Backend Engineering                █████████████████░░░  85%
+Database Architecture              ████████████████░░░░  80%
+Cloud & DevOps                     █████████████░░░░░░░  65%
+```
+
+> **The goal isn't to know every technology.
+> The goal is to understand how to engineer reliable solutions.**
+
+---
+
+# 🏗️ My Development Philosophy
+
+```text
+        IDEA
+         │
+         ▼
+   ┌─────────────┐
+   │   DESIGN    │
+   └──────┬──────┘
+          │
+          ▼
+   ┌─────────────┐
+   │  ARCHITECT  │
+   └──────┬──────┘
+          │
+          ▼
+   ┌─────────────┐
+   │   DEVELOP   │
+   └──────┬──────┘
+          │
+          ▼
+   ┌─────────────┐
+   │    TEST     │
+   └──────┬──────┘
+          │
+          ▼
+   ┌─────────────┐
+   │   DEPLOY    │
+   └──────┬──────┘
+          │
+          ▼
+      🚀 IMPACT
+```
+
+**Clean Code → Good Architecture → Reliable Systems → Real Impact**
+
+---
+
+# 🤝 Let's Connect
+
+I'm always interested in:
+
+* 💼 Software engineering opportunities
+* 🚀 Freelance projects
+* 🤝 Collaboration
+* 💡 Interesting software ideas
+* 🌱 Open-source projects
+* 🧠 Learning from other developers
+
+<p align="center">
+
+<a href="https://samuelportweb.vercel.app">
+<img src="https://img.shields.io/badge/🌐%20Portfolio-Visit%20My%20Website-0A66C2?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/Eva3949">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://evadevstudio.com">
+<img src="https://img.shields.io/badge/EvaDevStudio-6C47FF?style=for-the-badge" />
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 🚀 Building. Learning. Engineering.
+
+**Software Engineering Student @ ASTU · Full-Stack Developer · Flutter Developer**
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=Eva3949&style=for-the-badge&color=0A66C2&label=PROFILE+VIEWS" />
+
+<br><br>
+
+⭐ **If you find my work interesting, consider giving my repositories a star!**
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:4F46E5,100:0A66C2&height=120&section=footer" width="100%" />
